@@ -1,1 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Digital Pet</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/lkh3ifm.css">
+  </head>
+
+  <body>
+    <!-- Webcam -->
+    <video id="video" autoplay playsinline></video>
+    <img id="backdrop" src="./img/backdrop.png" usemap="#image-map">
+  
+    <a href="pet.html">
+      <img id="folders" src="./img/petfolder.png" style="top:25%" href="pet.html">
+    </a>
+    <a  href="feed.html">
+      <img id="folders" src="./img/feedfolder.png" style="top:50%" href="feed.html">
+    </a>
+    <a  href="bathe.html">
+      <img id="folders" src="./img/bathefolder.png" style="top:75%" href="index.html">
+    </a>
+    <!-- <a  href="play.html">
+      <img id="folders" src="./img/playfolder.png" style="top:75%" href="play.html">
+    </a> -->
+
+    <!-- <div class="box draggable" style="left:100px; top:100px;"><img style="width: 100%;" src="./img/bird.png"></div> -->
+    <div class="box draggable" id="bunny" style="left:550px; top:160px;"><img id="bunnyImg" style="width: 125%;" src="./img/bunnybathstatic.png"></div>
+    <div class="box draggable" id="soap" style="right:425px; top:560px;"><img style="width: 100%;" src="./img/soap.png"></div>
+    <div class="box draggable" id="carrot" style="right:625px; top:560px;"><img style="width: 180%;" src="./img/carrot.png"></div>
+    <div class="box draggable" id="hand" style="right:800px; top:560px;"><img style="width: 85%;" src="./img/hand.png"></div>
+    <div class="box draggable" id="ball" style="left:400px; top:565px;"><img style="width: 130%;" src="./img/ball.png"></div>
+    <!-- <img id="photobooth" style="width: 35%;" src="./img/photobootg.png"> -->
+    <div id="special">Scrub scrub scrub!</div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+
+  <!-- <map name="image-map">
+      <area target="" alt="pet" title="pet" href="pet.html" coords="396,431,148,376" shape="rect">
+      <area target="" alt="feed" title="feed" href="feed.html" coords="396,495,148,438" shape="rect">
+      <area target="" alt="bathe" title="bathe" href="bathe.html" coords="148,504,396,559" shape="rect">
+      <area target="" alt="play" title="play" href="play.html" coords="148,572,396,629" shape="rect">
+      <area target="" alt="portfolio" title="portfolio" href="https://megan-sharon.com/" coords="148,695,396,753" shape="rect">
+      <area target="" alt="instagram" title="instagram" href="https://www.instagram.com/m3ganbytes/" coords="148,762,398,814" shape="rect">
+      <area target="" alt="m3gan" title="m3gan" href="https://msharon-art.github.io/m3gan/" coords="148,824,398,874" shape="rect">
+      <area target="" alt="trinketarchive" title="trinketarchive" href="https://msharon-art.github.io/trinketarchive/" coords="148,884,398,944" shape="rect">
+      <area target="" alt="pink" title="pink" href="" coords="148,951,398,1008" shape="rect">
+  </map> -->
+</html>
